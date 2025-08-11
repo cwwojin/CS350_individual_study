@@ -133,3 +133,4 @@ dist
 *.http
 *tmp*
 *.zip
+tmp/
